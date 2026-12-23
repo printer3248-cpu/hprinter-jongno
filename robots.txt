@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://jongno.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:7d805fd498024f0e0bbf21b28da9c2cf1b2b1f2e81e35b28e8087b2eae8b8867:+ycxTMckyLE/oPolAslP4Q==
